@@ -1,0 +1,21 @@
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+
+# DVC files
+.dvc/tmp/
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
