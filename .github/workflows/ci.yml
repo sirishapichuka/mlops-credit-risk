@@ -24,6 +24,9 @@ jobs:
           pip install -r requirements.txt
           pip install pytest
 
+      - name: Pull data with DVC
+        run: dvc pull
+
       - name: Run unit tests
         run: pytest
 
