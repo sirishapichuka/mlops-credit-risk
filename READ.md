@@ -1,1 +1,1 @@
-git
+echo "# MLOps Credit Risk Project" >> README.md
