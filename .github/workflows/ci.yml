@@ -25,7 +25,7 @@ jobs:
           pip install pytest
 
       - name: Run unit tests
-        run: python -m pytest
+        run: PYTHONPATH=. python -m pytest
 
       - name: Build Docker image
         run: docker build -t credit-risk-api .
