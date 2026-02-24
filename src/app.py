@@ -1,15 +1,13 @@
-import mlflow.pyfunc
+import joblib
 from fastapi import FastAPI
 from pydantic import BaseModel
 import pandas as pd
 
 app = FastAPI()
 
-print("Loading Production model from MLflow Registry...")
+print("Loading Production model...")
 
-model = mlflow.pyfunc.load_model(
-    model_uri="./mlruns/1/models/m-116cba1dc61b4c408c95cbc5df45b3e7/artifacts"
-)
+model = joblib.load("models/model.pkl")
 
 print("Model loaded successfully!")
 
