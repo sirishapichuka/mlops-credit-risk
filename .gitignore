@@ -1,21 +1,21 @@
-# Data files
-data/raw/*.csv
-data/processed/*.csv
+# Python
+__pycache__/
+*.pyc
 
-# DVC files
-.dvc/tmp/
-
-# Virtual environment
+# Virtual Environment
 venv/
 
-# Python cache
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
+# MLflow
+mlruns/
+mlflow.db
 
-# IDE
+# Models
+models/
+
+# VS Code
 .vscode/
-.idea/
-*.swp
-*.swo
+
+# Logs
+*.log
+
+.ipynb_checkpoints/
